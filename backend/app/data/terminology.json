@@ -1,0 +1,514 @@
+{
+  "standards": {
+    "rxnorm": "http://www.nlm.nih.gov/research/umls/rxnorm",
+    "snomed_ct": "http://snomed.info/sct",
+    "icd10cm": "http://hl7.org/fhir/sid/icd-10-cm",
+    "ucum": "http://unitsofmeasure.org"
+  },
+  "drugs": [
+    {
+      "canonical_name": "amoxicillin",
+      "rxcui": "723",
+      "rxnorm_display": "amoxicillin",
+      "drug_class": "Antibacterial",
+      "aliases": [
+        "amoxicillin",
+        "amoxycillin",
+        "amox",
+        "augmentin",
+        "mox",
+        "moxikind",
+        "novamox",
+        "almox",
+        "ಅಮೋಕ್ಸಿಸಿಲಿನ್",
+        "ಅಮೋಕ್ಸಿಸಿಲ್ಲಿನ್",
+        "ಆಗ್ಮೆಂಟಿನ್"
+      ]
+    },
+    {
+      "canonical_name": "azithromycin",
+      "rxcui": "18631",
+      "rxnorm_display": "azithromycin",
+      "drug_class": "Antibacterial",
+      "aliases": [
+        "azithromycin",
+        "azithral",
+        "azee",
+        "azax",
+        "zithromax",
+        "ಆಝಿಥ್ರೋಮೈಸಿನ್",
+        "ಅಜಿಥ್ರೋಮೈಸಿನ್",
+        "ಅಜಿತ್ರಲ್"
+      ]
+    },
+    {
+      "canonical_name": "ciprofloxacin",
+      "rxcui": "2551",
+      "rxnorm_display": "ciprofloxacin",
+      "drug_class": "Antibacterial",
+      "aliases": [
+        "ciprofloxacin",
+        "ciplox",
+        "cifran",
+        "cipro",
+        "ಸಿಪ್ರೋಫ್ಲಾಕ್ಸೆಸಿನ್",
+        "ಸಿಪ್ರೋಫ್ಲಾಕ್ಸಸಿನ್",
+        "ಸಿಪ್ಲಾಕ್ಸ್"
+      ]
+    },
+    {
+      "canonical_name": "cefixime",
+      "rxcui": "25033",
+      "rxnorm_display": "cefixime",
+      "drug_class": "Antibacterial",
+      "aliases": [
+        "cefixime",
+        "taxim-o",
+        "taxim o",
+        "zifi",
+        "mahacef",
+        "ceftas",
+        "ಕೆಫಿಕ್ಸೈಮ್",
+        "ಸೆಫಿಕ್ಸೈಮ್",
+        "ಝಿಫಿ"
+      ]
+    },
+    {
+      "canonical_name": "doxycycline",
+      "rxcui": "3640",
+      "rxnorm_display": "doxycycline",
+      "drug_class": "Antibacterial",
+      "aliases": [
+        "doxycycline",
+        "doxy",
+        "doxt",
+        "doxy-1",
+        "ಡಾಕ್ಸಿಸೈಕ್ಲಿನ್",
+        "ಡಾಕ್ಸಿ"
+      ]
+    },
+    {
+      "canonical_name": "metronidazole",
+      "rxcui": "6922",
+      "rxnorm_display": "metronidazole",
+      "drug_class": "Antibacterial",
+      "aliases": [
+        "metronidazole",
+        "flagyl",
+        "metrogyl",
+        "metron",
+        "ಮೆಟ್ರೋನಿಡಝೋಲ್",
+        "ಮೆಟ್ರೋನಿಡಜೋಲ್",
+        "ಫ್ಲಾಜಿಲ್"
+      ]
+    },
+    {
+      "canonical_name": "cephalexin",
+      "rxcui": "2231",
+      "rxnorm_display": "cephalexin",
+      "drug_class": "Antibacterial",
+      "aliases": [
+        "cephalexin",
+        "cefalexin",
+        "sporidex",
+        "phexin",
+        "ಸೆಫಲೆಕ್ಸಿನ್",
+        "ಕೆಫಲೆಕ್ಸಿನ್"
+      ]
+    },
+    {
+      "canonical_name": "ampicillin",
+      "rxcui": "733",
+      "rxnorm_display": "ampicillin",
+      "drug_class": "Antibacterial",
+      "aliases": [
+        "ampicillin",
+        "ampiclox",
+        "campicillin",
+        "ಆಂಪಿಸಿಲಿನ್"
+      ]
+    },
+    {
+      "canonical_name": "ceftriaxone",
+      "rxcui": "2193",
+      "rxnorm_display": "ceftriaxone",
+      "drug_class": "Antibacterial",
+      "aliases": [
+        "ceftriaxone",
+        "monocef",
+        "xone",
+        "ಸೆಫ್ಟ್ರಿಯಾಕ್ಸೋನ್"
+      ]
+    },
+    {
+      "canonical_name": "erythromycin",
+      "rxcui": "4053",
+      "rxnorm_display": "erythromycin",
+      "drug_class": "Antibacterial",
+      "aliases": [
+        "erythromycin",
+        "althrocin",
+        "erythrocin",
+        "ಎರಿಥ್ರೋಮೈಸಿನ್"
+      ]
+    },
+    {
+      "canonical_name": "trimethoprim",
+      "rxcui": "10829",
+      "rxnorm_display": "trimethoprim",
+      "drug_class": "Antibacterial",
+      "aliases": [
+        "trimethoprim",
+        "cotrimoxazole",
+        "septran",
+        "bactrim",
+        "ಟ್ರೈಮೆಥೋಪ್ರಿಮ್"
+      ]
+    },
+    {
+      "canonical_name": "sulfamethoxazole",
+      "rxcui": "10180",
+      "rxnorm_display": "sulfamethoxazole",
+      "drug_class": "Antibacterial",
+      "aliases": [
+        "sulfamethoxazole",
+        "sulphamethoxazole",
+        "ಸಲ್ಫಮೆಥೋಕ್ಸಝೋಲ್"
+      ]
+    },
+    {
+      "canonical_name": "ofloxacin",
+      "rxcui": "7623",
+      "rxnorm_display": "ofloxacin",
+      "drug_class": "Antibacterial",
+      "aliases": [
+        "ofloxacin",
+        "oflox",
+        "zanocin",
+        "o2",
+        "ಒಫ್ಲಾಕ್ಸಸಿನ್",
+        "ಒಫ್ಲಾಕ್ಸೆಸಿನ್"
+      ]
+    },
+    {
+      "canonical_name": "levofloxacin",
+      "rxcui": "82122",
+      "rxnorm_display": "levofloxacin",
+      "drug_class": "Antibacterial",
+      "aliases": [
+        "levofloxacin",
+        "levo",
+        "levoflox",
+        "tavanic",
+        "ಲಿವೋಫ್ಲಾಕ್ಸಸಿನ್",
+        "ಲಿವೋಫ್ಲಾಕ್ಸೆಸಿನ್"
+      ]
+    },
+    {
+      "canonical_name": "fluconazole",
+      "rxcui": "4450",
+      "rxnorm_display": "fluconazole",
+      "drug_class": "Antifungal",
+      "aliases": [
+        "fluconazole",
+        "forcan",
+        "fluka",
+        "zocon",
+        "ಫ್ಲೂಕೊನಾಝೋಲ್",
+        "ಫ್ಲುಕೊನಜೋಲ್"
+      ]
+    },
+    {
+      "canonical_name": "clotrimazole",
+      "rxcui": "2623",
+      "rxnorm_display": "clotrimazole",
+      "drug_class": "Antifungal",
+      "aliases": [
+        "clotrimazole",
+        "candid",
+        "canesten",
+        "ಕ್ಲೋಟ್ರಿಮಝೋಲ್",
+        "ಕ್ಲೋಟ್ರಿಮಜೋಲ್"
+      ]
+    },
+    {
+      "canonical_name": "itraconazole",
+      "rxcui": "28031",
+      "rxnorm_display": "itraconazole",
+      "drug_class": "Antifungal",
+      "aliases": [
+        "itraconazole",
+        "canditral",
+        "itrasys",
+        "ಇಟ್ರಾಕೊನಾಝೋಲ್",
+        "ಇಟ್ರಾಕೊನಜೋಲ್"
+      ]
+    },
+    {
+      "canonical_name": "acyclovir",
+      "rxcui": "281",
+      "rxnorm_display": "acyclovir",
+      "drug_class": "Antiviral",
+      "aliases": [
+        "acyclovir",
+        "aciclovir",
+        "acivir",
+        "zovirax",
+        "ಅಸೈಕ್ಲೋವಿರ್"
+      ]
+    },
+    {
+      "canonical_name": "oseltamivir",
+      "rxcui": "260101",
+      "rxnorm_display": "oseltamivir",
+      "drug_class": "Antiviral",
+      "aliases": [
+        "oseltamivir",
+        "tamiflu",
+        "fluvir",
+        "ಒಸೆಲ್ಟಾಮಿವಿರ್"
+      ]
+    },
+    {
+      "canonical_name": "albendazole",
+      "rxcui": "430",
+      "rxnorm_display": "albendazole",
+      "drug_class": "Antiparasitic",
+      "aliases": [
+        "albendazole",
+        "zentel",
+        "bendex",
+        "ಆಲ್ಬೆಂಡಝೋಲ್",
+        "ಆಲ್ಬೆಂಡಜೋಲ್"
+      ]
+    },
+    {
+      "canonical_name": "ivermectin",
+      "rxcui": "6069",
+      "rxnorm_display": "ivermectin",
+      "drug_class": "Antiparasitic",
+      "aliases": [
+        "ivermectin",
+        "ivermectol",
+        "ivrea",
+        "ಐವರ್ಮೆಕ್ಟಿನ್"
+      ]
+    },
+    {
+      "canonical_name": "acetaminophen",
+      "rxcui": "161",
+      "rxnorm_display": "acetaminophen",
+      "drug_class": "Non-antimicrobial",
+      "aliases": [
+        "acetaminophen",
+        "paracetamol",
+        "pcm",
+        "dolo",
+        "dolo 650",
+        "crocin",
+        "calpol",
+        "ಪ್ಯಾರಸೆಟಮೋಲ್",
+        "ಪ್ಯಾರಸಿಟಮಾಲ್",
+        "ಡೋಲೋ",
+        "ಅಸೆಟಾಮಿನೋಫೆನ್"
+      ]
+    },
+    {
+      "canonical_name": "ibuprofen",
+      "rxcui": "5640",
+      "rxnorm_display": "ibuprofen",
+      "drug_class": "Non-antimicrobial",
+      "aliases": [
+        "ibuprofen",
+        "brufen",
+        "ಐಬುಪ್ರೋಫೆನ್"
+      ]
+    },
+    {
+      "canonical_name": "cetirizine",
+      "rxcui": "20610",
+      "rxnorm_display": "cetirizine",
+      "drug_class": "Non-antimicrobial",
+      "aliases": [
+        "cetirizine",
+        "cetzine",
+        "okacet",
+        "zyrtec",
+        "ಸೆಟಿರಿಜಿನ್"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "canonical_term": "cough",
+      "snomed_ct": {
+        "code": "49727002",
+        "display": "Cough"
+      },
+      "icd10cm": {
+        "code": "R05.9",
+        "display": "Cough, unspecified"
+      },
+      "aliases": [
+        "cough",
+        "coughing",
+        "dry cough",
+        "wet cough",
+        "ಕೆಮ್ಮು"
+      ]
+    },
+    {
+      "canonical_term": "fever",
+      "snomed_ct": {
+        "code": "386661006",
+        "display": "Fever"
+      },
+      "icd10cm": {
+        "code": "R50.9",
+        "display": "Fever, unspecified"
+      },
+      "aliases": [
+        "fever",
+        "high temperature",
+        "pyrexia",
+        "ಜ್ವರ"
+      ]
+    },
+    {
+      "canonical_term": "sore throat",
+      "snomed_ct": {
+        "code": "267102003",
+        "display": "Sore throat"
+      },
+      "icd10cm": {
+        "code": "R07.0",
+        "display": "Pain in throat"
+      },
+      "aliases": [
+        "sore throat",
+        "throat pain",
+        "pain in throat",
+        "throat ache",
+        "ಗಂಟಲು ನೋವು"
+      ]
+    },
+    {
+      "canonical_term": "skin infection",
+      "snomed_ct": {
+        "code": "108365000",
+        "display": "Infection of skin"
+      },
+      "icd10cm": {
+        "code": "L08.9",
+        "display": "Local infection of the skin and subcutaneous tissue, unspecified"
+      },
+      "aliases": [
+        "skin infection",
+        "skin rash",
+        "boil",
+        "fungal skin infection",
+        "ಚರ್ಮದ ಸೋಂಕು"
+      ]
+    },
+    {
+      "canonical_term": "diarrhea",
+      "snomed_ct": {
+        "code": "62315008",
+        "display": "Diarrhea"
+      },
+      "icd10cm": {
+        "code": "R19.7",
+        "display": "Diarrhea, unspecified"
+      },
+      "aliases": [
+        "diarrhea",
+        "diarrhoea",
+        "loose motion",
+        "loose motions",
+        "watery stool",
+        "ಭೇದಿ"
+      ]
+    },
+    {
+      "canonical_term": "urinary tract infection",
+      "snomed_ct": {
+        "code": "68566005",
+        "display": "Urinary tract infectious disease"
+      },
+      "icd10cm": {
+        "code": "N39.0",
+        "display": "Urinary tract infection, site not specified"
+      },
+      "aliases": [
+        "urinary tract infection",
+        "uti",
+        "burning urination",
+        "urine infection",
+        "ಮೂತ್ರನಾಳದ ಸೋಂಕು"
+      ]
+    },
+    {
+      "canonical_term": "wound infection",
+      "snomed_ct": {
+        "code": "76844004",
+        "display": "Local infection of wound"
+      },
+      "icd10cm": {
+        "code": "L08.9",
+        "display": "Local infection of the skin and subcutaneous tissue, unspecified"
+      },
+      "aliases": [
+        "wound infection",
+        "infected wound",
+        "cut infection",
+        "pus in wound",
+        "ಗಾಯದ ಸೋಂಕು"
+      ]
+    },
+    {
+      "canonical_term": "ear pain",
+      "snomed_ct": {
+        "code": "301354004",
+        "display": "Pain of ear"
+      },
+      "icd10cm": {
+        "code": "H92.09",
+        "display": "Otalgia, unspecified ear"
+      },
+      "aliases": [
+        "ear pain",
+        "earache",
+        "otalgia",
+        "pain in ear",
+        "ಕಿವಿ ನೋವು"
+      ]
+    }
+  ],
+  "ucum_units": [
+    {
+      "code": "mg",
+      "display": "milligram",
+      "aliases": ["mg", "milligram", "milligrams", "ಮಿ.ಗ್ರಾಂ"]
+    },
+    {
+      "code": "mL",
+      "display": "milliliter",
+      "aliases": ["ml", "mL", "milliliter", "milliliters", "millilitre", "millilitres", "ಮಿ.ಲೀ"]
+    },
+    {
+      "code": "d",
+      "display": "day",
+      "aliases": ["d", "day", "days", "ದಿನ", "ದಿನಗಳು"]
+    },
+    {
+      "code": "%",
+      "display": "percent",
+      "aliases": ["%", "percent", "pct"]
+    },
+    {
+      "code": "g",
+      "display": "gram",
+      "aliases": ["g", "gm", "gram", "grams", "ಗ್ರಾಂ"]
+    }
+  ]
+}

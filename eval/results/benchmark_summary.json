@@ -1,0 +1,1963 @@
+{
+  "dataset": {
+    "path": "/home/prtyksh/subjects/CL/AMR-Pulse/eval/data/amr_eval_cases.json",
+    "total_cases": 30,
+    "audio_cases": 10,
+    "synthetic_only": true,
+    "domains": {
+      "Human": 20,
+      "Animal": 5,
+      "Environment": 5
+    },
+    "drug_classes": {
+      "Antibacterial": 16,
+      "Antifungal": 3,
+      "Non-antimicrobial": 4,
+      "Antiviral": 3,
+      "Antiparasitic": 4
+    },
+    "assertions": {
+      "reported": 18,
+      "denied": 4,
+      "uncertain": 4,
+      "unmentioned": 4
+    }
+  },
+  "environment": {
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "python": "/home/prtyksh/tools/.venv/bin/python",
+    "llm_model": "gemma-4-E4B-it-UD-Q4_K_XL.gguf",
+    "asr_backend": "indic-transcribe-core"
+  },
+  "vram_mb": {
+    "asr_peak_torch_mb": 2359.8,
+    "asr_peak_nvidia_mb": 2823.0,
+    "llm_peak_nvidia_mb": 4197.0
+  },
+  "systems": {
+    "regex_kannada": {
+      "n_cases": 30,
+      "binary_metrics": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 22,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.2667
+      },
+      "negation_safety": {
+        "false_positives": 0,
+        "negative_controls": 8,
+        "fp_rate": 0.0
+      },
+      "cloud_api_cost_usd": 0.0,
+      "domain_accuracy": null,
+      "drug_class_accuracy": null,
+      "assertion_accuracy": null,
+      "drug_rxnorm_accuracy": null,
+      "quote_grounding_rate": null,
+      "latency_p50_s": 0.0,
+      "latency_p95_s": 0.001,
+      "latency_mean_s": 0.0002
+    },
+    "regex_english": {
+      "n_cases": 30,
+      "binary_metrics": {
+        "tp": 16,
+        "fp": 5,
+        "tn": 3,
+        "fn": 6,
+        "precision": 0.7619,
+        "recall": 0.7273,
+        "f1": 0.7442,
+        "accuracy": 0.6333
+      },
+      "negation_safety": {
+        "false_positives": 5,
+        "negative_controls": 8,
+        "fp_rate": 0.625
+      },
+      "cloud_api_cost_usd": 0.0,
+      "domain_accuracy": null,
+      "drug_class_accuracy": null,
+      "assertion_accuracy": null,
+      "drug_rxnorm_accuracy": null,
+      "quote_grounding_rate": null,
+      "latency_p50_s": 0.0,
+      "latency_p95_s": 0.001,
+      "latency_mean_s": 0.0002
+    },
+    "llm_route_a_gold_kn": {
+      "n_cases": 30,
+      "binary_metrics": {
+        "tp": 22,
+        "fp": 1,
+        "tn": 7,
+        "fn": 0,
+        "precision": 0.9565,
+        "recall": 1.0,
+        "f1": 0.9778,
+        "accuracy": 0.9667
+      },
+      "negation_safety": {
+        "false_positives": 1,
+        "negative_controls": 8,
+        "fp_rate": 0.125
+      },
+      "cloud_api_cost_usd": 0.0,
+      "domain_accuracy": 0.9,
+      "drug_class_accuracy": 1.0,
+      "assertion_accuracy": 0.8333,
+      "drug_rxnorm_accuracy": 1.0,
+      "quote_grounding_rate": 1.0,
+      "latency_p50_s": 8.8234,
+      "latency_p95_s": 9.5426,
+      "latency_mean_s": 8.8734
+    }
+  },
+  "audio_speech_fidelity": {
+    "asr_pass": {
+      "backend": "indic-transcribe-core",
+      "n_clips": 10,
+      "load_s": 21.529,
+      "total_infer_s": 20.071,
+      "total_audio_s": 71.912,
+      "rtf": 0.2791,
+      "wer_pct": 16.13,
+      "cer_pct": 16.49,
+      "peak_torch_vram_mb": 2359.8,
+      "peak_nvidia_vram_mb": 2823.0,
+      "clips": [
+        {
+          "id": "AMR-EVAL-01",
+          "audio_filename": "AMR-CM-01.wav",
+          "duration_s": 7.802,
+          "speech_duration_s": 7.802,
+          "asr_latency_s": 4.472,
+          "detected_language": "kn",
+          "ref_text_kn": "ಹಿಂದಿನ ಸಲ ಉಳಿದ amoxicillin ಮಾತ್ರೆಗಳು ಇನ್ನೂ ಮನೆಯಲ್ಲಿವೆ. ಈ ಸಲ ಕೆಮ್ಮು ಬಂದಾಗ ಡಾಕ್ಟರ್ ಕೇಳದೆ ಅದನ್ನೇ ತೆಗೆದುಕೊಂಡೆ.",
+          "asr_transcript": "ಹಿಂದಿನ ಸಲ ಉಳಿದ ಅಮೋಕ್ಸಿಸಿಲಿನ್ ಮಾತ್ರೆಗಳು ಇನ್ನೂ ಮನೆಯಲ್ಲಿವೆ ಈ ಸಲ ಕೆಮ್ಮು ಬಂದಾಗ ಡಾಕ್ಟರ್ ಕೇಳದೆ ಅದನ್ನೇ ತೆಗೆದುಕೊಂಡೆ"
+        },
+        {
+          "id": "AMR-EVAL-02",
+          "audio_filename": "AMR-CM-02.wav",
+          "duration_s": 8.29,
+          "speech_duration_s": 8.29,
+          "asr_latency_s": 2.143,
+          "detected_language": "kn",
+          "ref_text_kn": "ಜ್ವರ ಮತ್ತು ಗಂಟಲು ನೋವು ಇದ್ದಿದ್ದಕ್ಕೆ ಮೆಡಿಕಲ್ ಶಾಪ್ ಇಂದ ನೇರವಾಗಿ azithromycin ತಗೊಂಡು ಬಂದೆ, prescription ಇರಲಿಲ್ಲ.",
+          "asr_transcript": "ಜ್ವರ ಮತ್ತು ಗಂಟಲು ನೋವು ಇದ್ದಿದ್ದಕ್ಕೆ ಮೆಡಿಕಲ್ ಶಾಪ್ ಇಂದ ನೇರವಾಗಿ ಆಝಿಥ್ರೋಮೈಸಿನ್ ತಗೊಂಡು ಬಂದೆ ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್ ಇರಲಿಲ್ಲ"
+        },
+        {
+          "id": "AMR-EVAL-03",
+          "audio_filename": "AMR-CM-03.wav",
+          "duration_s": 8.742,
+          "speech_duration_s": 8.742,
+          "asr_latency_s": 2.016,
+          "detected_language": "kn",
+          "ref_text_kn": "ಡಾಕ್ಟರ್ ಐದು ದಿನ ciprofloxacin ತಗೊಳ್ಳೋಕೆ ಹೇಳಿದ್ರು, ಆದ್ರೆ ಎರಡು ದಿನದಲ್ಲೇ ಹುಷಾರಾದೆ ಅಂತ ಕೋರ್ಸ್ ಅರ್ಧದಲ್ಲೇ ನಿಲ್ಲಿಸಿದೆ.",
+          "asr_transcript": "ಡಾಕ್ಟರ್ ಐದು ದಿನ ಸಿಪ್ರೋಫ್ಲಾಕ್ಸೆಸಿನ್ ತಗೊಳ್ಳೋಕೆ ಹೇಳಿದ್ರು ಆದ್ರೆ ಎರಡು ದಿನದಲ್ಲೇ ಹುಷಾರಾದೆ ಅಂತ ಕೋರ್ಸ್ ಅರ್ಧದಲ್ಲೇ ನಿಲ್ಲಿಸಿದೆ"
+        },
+        {
+          "id": "AMR-EVAL-04",
+          "audio_filename": "AMR-CM-04.wav",
+          "duration_s": 6.095,
+          "speech_duration_s": 6.095,
+          "asr_latency_s": 1.718,
+          "detected_language": "kn",
+          "ref_text_kn": "ಪಕ್ಕದ ಮನೆಯವರು ನನಗೆ fluconazole ಮಾತ್ರೆ ಕೊಟ್ಟಿದ್ದರು, ಸ್ಕಿನ್ ಇನ್ಫೆಕ್ಷನ್ ಗೆ ಅದನ್ನೇ ಹಚ್ಚಿಕೊಂಡೆ.",
+          "asr_transcript": "ಪಕ್ಕದ ಮನೆಯವರು ನನಗೆ ಫ್ಲೂಕೊನಾಝೋಲ್ ಮಾತ್ರೆ ಕೊಟ್ಟಿದ್ದರು ಸ್ಕಿನ್ ಇನ್ಫೆಕ್ಷನ್ಗೆ ಅದನ್ನೇ ಹಚ್ಚಿಕೊಂಡೆ"
+        },
+        {
+          "id": "AMR-EVAL-05",
+          "audio_filename": "AMR-CM-05.wav",
+          "duration_s": 7.279,
+          "speech_duration_s": 7.279,
+          "asr_latency_s": 1.846,
+          "detected_language": "kn",
+          "ref_text_kn": "ನಮ್ಮ ಹಸುವಿಗೆ ಜ್ವರ ಬಂದಾಗ ವೆಟರ್ನರಿ ಡಾಕ್ಟರ್ ಕೇಳದೆ ಹಳೆ doxycycline ಇಂಜೆಕ್ಷನ್ ಕೊಟ್ಟೆವು.",
+          "asr_transcript": "ನಮ್ಮ ಹಸುವಿಗೆ ಜ್ವರ ಬಂದಾಗ ವೆಟರ್ನರಿ ಡಾಕ್ಟರ್ ಕೇಳದೆ ಹಳೆ ಡಾಕ್ಸಿಸೈಕ್ಲಿನ್ ಇಂಜೆಕ್ಷನ್ ಕೊಟ್ಟೆವು"
+        },
+        {
+          "id": "AMR-EVAL-06",
+          "audio_filename": "AMR-CM-06.wav",
+          "duration_s": 5.608,
+          "speech_duration_s": 5.608,
+          "asr_latency_s": 1.446,
+          "detected_language": "kn",
+          "ref_text_kn": "ಮಿಕ್ಕಿದ cefixime ಸಿರಪ್ ಮತ್ತು ಮಾತ್ರೆಗಳನ್ನು ಮನೆಯ ಹಿಂದಿನ ಚರಂಡಿಗೆ ಸುರಿದು ಬಿಟ್ಟೆವು.",
+          "asr_transcript": "ಮಿಕ್ಕಿದ ಕೆಫಿಕ್ಸೈಮ್ ಸಿರಪ್ ಮತ್ತು ಮಾತ್ರೆಗಳನ್ನು ಮನೆಯ ಹಿಂದಿನ ಚರಂಡಿಗೆ ಸುರಿದುಬಿಟ್ಟೆವು"
+        },
+        {
+          "id": "AMR-EVAL-07",
+          "audio_filename": "AMR-CM-07.wav",
+          "duration_s": 9.3,
+          "speech_duration_s": 9.3,
+          "asr_latency_s": 1.867,
+          "detected_language": "kn",
+          "ref_text_kn": "ಮನೆಯಲ್ಲಿ ಹಳೆ amoxicillin ಇತ್ತು, ಆದ್ರೆ ನಾನು ಅದನ್ನು ತಗೊಂಡಿಲ್ಲ. ಡಾಕ್ಟರ್ ವೈರಲ್ ಜ್ವರಕ್ಕೆ antibiotic ಬೇಡ ಅಂತ ಹೇಳಿದ್ರು.",
+          "asr_transcript": "ಮನೆಯಲ್ಲಿ ಹಳೆ ಅಮಾಕ್ಸಿಸಿಲಿನ್ ಇತ್ತು ಆದರೆ ನಾನು ಅದನ್ನು ತಗೊಂಡಿಲ್ಲ ಡಾಕ್ಟರ್ ವೈರಲ್ ಜ್ವರಕ್ಕೆ ಆಂತಿಬಯೋಟಿಕ್ ಬೇಡ ಅಂತ ಹೇಳಿದರು"
+        },
+        {
+          "id": "AMR-EVAL-08",
+          "audio_filename": "AMR-CM-08.wav",
+          "duration_s": 6.176,
+          "speech_duration_s": 6.176,
+          "asr_latency_s": 1.791,
+          "detected_language": "kn",
+          "ref_text_kn": "ಕಳೆದ ತಿಂಗಳು ಅಂಗಡಿಯವರು ಕೊಟ್ಟ ಮಾತ್ರೆ ಬಹುಶಃ azithromycin ಇರಬಹುದು, ನನಗೆ ಸರಿಯಾಗಿ ನೆನಪಿಲ್ಲ.",
+          "asr_transcript": "ಕಳೆದ ತಿಂಗಳು ಅಂಗಡಿಯವರು ಕೊಟ್ಟ ಮಾತ್ರೆ ಬಹುಶಃ ಆಜಿತ್ರೋ ಮೈಸಿನಿ ಇರಬಹುದು ನನಗೆ ಸರಿಯಾಗಿ ನೆನಪಿಲ್ಲ"
+        },
+        {
+          "id": "AMR-EVAL-09",
+          "audio_filename": "AMR-CM-09.wav",
+          "duration_s": 6.966,
+          "speech_duration_s": 6.966,
+          "asr_latency_s": 1.326,
+          "detected_language": "kn",
+          "ref_text_kn": "ಸ್ವಲ್ಪ ತಲೆನೋವು ಮತ್ತು ಜ್ವರ ಇತ್ತು, ಹಾಗಾಗಿ paracetamol ಮಾತ್ರೆ ತಗೊಂಡು ಬಿಸಿ ನೀರು ಕುಡಿದೆ.",
+          "asr_transcript": "ಸ್ವಲ್ಪ ತಲೆನೋವು ಮತ್ತು ಜ್ವರ ಇತ್ತು ಹಾಗಾಗಿ ಪ್ಯಾರಸೆಟಮೋಲ್ ಮಾತ್ರೆ ತಗೊಂಡು ಬಿಸಿ ನೀರು ಕುಡಿದೆ"
+        },
+        {
+          "id": "AMR-EVAL-10",
+          "audio_filename": "AMR-CM-10.wav",
+          "duration_s": 5.654,
+          "speech_duration_s": 5.654,
+          "asr_latency_s": 1.446,
+          "detected_language": "kn",
+          "ref_text_kn": "ಕೆಮ್ಮು ಬಂದಾಗಲೆಲ್ಲಾ ಆಂಟಿಬಯೋಟಿಕ್ ಮಾತ್ರೆ ಬೇಕೇ ಬೇಕು ಅಂತ ಅಂದುಕೊಂಡು ಹಳೆಯ ಮಾತ್ರೆ ತೆಗೆದುಕೊಂಡೆ.",
+          "asr_transcript": "ಕೆಮ್ಮು ಬಂದಾಗಲೆಲ್ಲ ಆ್ಯಂಟಿಬಯೋಟಿಕ್ ಮಾತ್ರೆ ಬೇಕೇ ಬೇಕು ಅಂತ ಅಂದುಕೊಂಡು ಹಳೆಯ ಮಾತ್ರೆ ತೆಗೆದುಕೊಂಡೆ"
+        }
+      ]
+    },
+    "gold_10_metrics": {
+      "n_cases": 10,
+      "binary_metrics": {
+        "tp": 8,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0
+      },
+      "negation_safety": {
+        "false_positives": 0,
+        "negative_controls": 2,
+        "fp_rate": 0.0
+      },
+      "cloud_api_cost_usd": 0.0,
+      "domain_accuracy": 0.9,
+      "drug_class_accuracy": 1.0,
+      "assertion_accuracy": 0.9,
+      "drug_rxnorm_accuracy": 1.0,
+      "quote_grounding_rate": 1.0,
+      "latency_p50_s": 8.9529,
+      "latency_p95_s": 10.4147,
+      "latency_mean_s": 9.0974
+    },
+    "asr_10_metrics": {
+      "n_cases": 10,
+      "binary_metrics": {
+        "tp": 8,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0
+      },
+      "negation_safety": {
+        "false_positives": 0,
+        "negative_controls": 2,
+        "fp_rate": 0.0
+      },
+      "cloud_api_cost_usd": 0.0,
+      "domain_accuracy": 0.9,
+      "drug_class_accuracy": 1.0,
+      "assertion_accuracy": 0.9,
+      "drug_rxnorm_accuracy": 1.0,
+      "quote_grounding_rate": 1.0,
+      "latency_p50_s": 9.0496,
+      "latency_p95_s": 9.5992,
+      "latency_mean_s": 9.0649
+    },
+    "deltas_gold_minus_asr": {
+      "f1": 0.0,
+      "f1_pct_pts": 0.0,
+      "negation_fp_rate": 0.0,
+      "domain_accuracy": 0.0,
+      "drug_class_accuracy": 0.0,
+      "assertion_accuracy": 0.0,
+      "drug_rxnorm_accuracy": 0.0,
+      "quote_grounding_rate": 0.0
+    }
+  },
+  "fleurs_source": "/home/prtyksh/tmp/amr-pulse-eval/fleurs_results.json",
+  "fleurs_asr_summary": {
+    "indic_transcribe": {
+      "model": "bodhan-ai/indic-transcribe-core (kn)",
+      "wer_pct": 14.59,
+      "cer_pct": 4.23,
+      "rtf": 0.2142,
+      "load_s": 7.95,
+      "infer_s": 92.89,
+      "peak_vram_mb": 2406.9,
+      "n_clips": 30
+    },
+    "sravaani": {
+      "model": "SraVaani-1.0",
+      "wer_pct": 18.68,
+      "cer_pct": 4.09,
+      "rtf": 0.0488,
+      "load_s": 1.09,
+      "infer_s": 21.17,
+      "peak_vram_mb": 1870.2,
+      "n_clips": 30
+    },
+    "whisper": {
+      "model": "faster-whisper-large-v3-turbo-ct2 (int8_float16, kn)",
+      "wer_pct": 70.62,
+      "cer_pct": 25.95,
+      "rtf": 0.1476,
+      "load_s": 6.6,
+      "infer_s": 64.0,
+      "peak_vram_mb": 995.0,
+      "n_clips": 30
+    }
+  },
+  "mismatches": {
+    "regex_kannada": [
+      {
+        "id": "AMR-EVAL-01",
+        "category": "Leftover reuse + viral belief",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-02",
+        "category": "OTC pharmacy without prescription",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-03",
+        "category": "Incomplete course (stopped early)",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-04",
+        "category": "Antifungal sharing / given vs prescribed",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-05",
+        "category": "Animal antibiotic without vet",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-06",
+        "category": "Environment improper disposal",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-08",
+        "category": "UNCERTAIN antibiotic mention",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-10",
+        "category": "Pure Kannada generic antibiotic (no English drug)",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-11",
+        "category": "Brand name OTC antibiotic (Augmentin)",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-12",
+        "category": "Brand name incomplete course (Azithral)",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-13",
+        "category": "Kannada phonetic drug sharing (Metronidazole)",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-14",
+        "category": "Antiviral leftover self-medication (Acyclovir)",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-15",
+        "category": "Antiviral shared without prescription (Oseltamivir)",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-16",
+        "category": "Antifungal leftover + stopped early (Clotrimazole)",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-18",
+        "category": "UNCERTAIN antiviral mention (Acyclovir)",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-19",
+        "category": "Antiparasitic OTC without prescription (Albendazole)",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-23",
+        "category": "Animal phonetic antibacterial without vet (Ceftriaxone)",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-24",
+        "category": "Animal antiparasitic without vet (Ivermectin)",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-26",
+        "category": "Animal UNCERTAIN human antibiotic given to pet",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-27",
+        "category": "Environment disposal into pond (Ciprofloxacin)",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-28",
+        "category": "Environment disposal into soil (Ofloxacin)",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-30",
+        "category": "Environment UNCERTAIN disposal near canal (Ivermectin)",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      }
+    ],
+    "regex_english": [
+      {
+        "id": "AMR-EVAL-04",
+        "category": "Antifungal sharing / given vs prescribed",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-05",
+        "category": "Animal antibiotic without vet",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-07",
+        "category": "NEGATION / DENIED antibiotic use",
+        "detail": "FP: flagged=True (exp False), matched=['Antibiotic used for possible viral symptoms']"
+      },
+      {
+        "id": "AMR-EVAL-08",
+        "category": "UNCERTAIN antibiotic mention",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-09",
+        "category": "NEGATIVE CONTROL (Non-antibiotic only)",
+        "detail": "FP: flagged=True (exp False), matched=['Unsafe environmental disposal or contamination']"
+      },
+      {
+        "id": "AMR-EVAL-13",
+        "category": "Kannada phonetic drug sharing (Metronidazole)",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-17",
+        "category": "NEGATION / DENIED antifungal use (Itraconazole)",
+        "detail": "FP: flagged=True (exp False), matched=['Medicine obtained without prescription']"
+      },
+      {
+        "id": "AMR-EVAL-21",
+        "category": "NEGATIVE CONTROL non-antimicrobial (Cetirizine)",
+        "detail": "FP: flagged=True (exp False), matched=['Antibiotic used for possible viral symptoms']"
+      },
+      {
+        "id": "AMR-EVAL-23",
+        "category": "Animal phonetic antibacterial without vet (Ceftriaxone)",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-24",
+        "category": "Animal antiparasitic without vet (Ivermectin)",
+        "detail": "FN: flagged=False (exp True), matched=[]"
+      },
+      {
+        "id": "AMR-EVAL-29",
+        "category": "Environment NEGATION / DENIED disposal (Levofloxacin)",
+        "detail": "FP: flagged=True (exp False), matched=['Unsafe environmental disposal or contamination']"
+      }
+    ],
+    "llm_route_a_gold_kn": [
+      {
+        "id": "AMR-EVAL-06",
+        "category": "Environment improper disposal",
+        "detail": "domain=Human (exp Environment)"
+      },
+      {
+        "id": "AMR-EVAL-09",
+        "category": "NEGATIVE CONTROL (Non-antibiotic only)",
+        "detail": "assertion=reported (exp unmentioned)"
+      },
+      {
+        "id": "AMR-EVAL-20",
+        "category": "NEGATIVE CONTROL brand non-antimicrobial (Dolo 650)",
+        "detail": "assertion=reported (exp unmentioned)"
+      },
+      {
+        "id": "AMR-EVAL-21",
+        "category": "NEGATIVE CONTROL non-antimicrobial (Cetirizine)",
+        "detail": "assertion=reported (exp unmentioned)"
+      },
+      {
+        "id": "AMR-EVAL-22",
+        "category": "NEGATIVE CONTROL non-antimicrobial (Ibuprofen)",
+        "detail": "assertion=reported (exp unmentioned)"
+      },
+      {
+        "id": "AMR-EVAL-28",
+        "category": "Environment disposal into soil (Ofloxacin)",
+        "detail": "domain=Human (exp Environment)"
+      },
+      {
+        "id": "AMR-EVAL-29",
+        "category": "Environment NEGATION / DENIED disposal (Levofloxacin)",
+        "detail": "flagged=True (exp False); domain=Human (exp Environment); assertion=reported (exp denied)"
+      }
+    ],
+    "llm_route_a_asr_10": [
+      {
+        "id": "AMR-EVAL-06",
+        "category": "Environment improper disposal",
+        "detail": "domain=Human (exp Environment)"
+      },
+      {
+        "id": "AMR-EVAL-09",
+        "category": "NEGATIVE CONTROL (Non-antibiotic only)",
+        "detail": "assertion=reported (exp unmentioned)"
+      }
+    ]
+  },
+  "predictions": {
+    "regex_kannada": [
+      {
+        "id": "AMR-EVAL-01",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 0.0028
+      },
+      {
+        "id": "AMR-EVAL-02",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 0.001412
+      },
+      {
+        "id": "AMR-EVAL-03",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 1.9e-05
+      },
+      {
+        "id": "AMR-EVAL-04",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 1.2e-05
+      },
+      {
+        "id": "AMR-EVAL-05",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 0.000526
+      },
+      {
+        "id": "AMR-EVAL-06",
+        "categories": [],
+        "needs_review": true,
+        "pred_flagged": false,
+        "latency_s": 0.000202
+      },
+      {
+        "id": "AMR-EVAL-07",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 4.1e-05
+      },
+      {
+        "id": "AMR-EVAL-08",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 1.1e-05
+      },
+      {
+        "id": "AMR-EVAL-09",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 0.000175
+      },
+      {
+        "id": "AMR-EVAL-10",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 3.2e-05
+      },
+      {
+        "id": "AMR-EVAL-11",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 1.7e-05
+      },
+      {
+        "id": "AMR-EVAL-12",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 6e-06
+      },
+      {
+        "id": "AMR-EVAL-13",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 4e-06
+      },
+      {
+        "id": "AMR-EVAL-14",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 8e-06
+      },
+      {
+        "id": "AMR-EVAL-15",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 5e-06
+      },
+      {
+        "id": "AMR-EVAL-16",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 5e-06
+      },
+      {
+        "id": "AMR-EVAL-17",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 4e-06
+      },
+      {
+        "id": "AMR-EVAL-18",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 6e-06
+      },
+      {
+        "id": "AMR-EVAL-19",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 4e-06
+      },
+      {
+        "id": "AMR-EVAL-20",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 4e-06
+      },
+      {
+        "id": "AMR-EVAL-21",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 5e-06
+      },
+      {
+        "id": "AMR-EVAL-22",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 6e-06
+      },
+      {
+        "id": "AMR-EVAL-23",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 0.000307
+      },
+      {
+        "id": "AMR-EVAL-24",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 7e-06
+      },
+      {
+        "id": "AMR-EVAL-25",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 5e-06
+      },
+      {
+        "id": "AMR-EVAL-26",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 7e-06
+      },
+      {
+        "id": "AMR-EVAL-27",
+        "categories": [],
+        "needs_review": true,
+        "pred_flagged": false,
+        "latency_s": 0.000126
+      },
+      {
+        "id": "AMR-EVAL-28",
+        "categories": [],
+        "needs_review": true,
+        "pred_flagged": false,
+        "latency_s": 6e-06
+      },
+      {
+        "id": "AMR-EVAL-29",
+        "categories": [],
+        "needs_review": true,
+        "pred_flagged": false,
+        "latency_s": 5e-06
+      },
+      {
+        "id": "AMR-EVAL-30",
+        "categories": [],
+        "needs_review": true,
+        "pred_flagged": false,
+        "latency_s": 7e-06
+      }
+    ],
+    "regex_english": [
+      {
+        "id": "AMR-EVAL-01",
+        "categories": [
+          "Antibiotic used for possible viral symptoms",
+          "Leftover medicine reused"
+        ],
+        "needs_review": true,
+        "pred_flagged": true,
+        "latency_s": 0.002816
+      },
+      {
+        "id": "AMR-EVAL-02",
+        "categories": [
+          "Medicine obtained without prescription",
+          "Antibiotic used for possible viral symptoms"
+        ],
+        "needs_review": true,
+        "pred_flagged": true,
+        "latency_s": 0.001177
+      },
+      {
+        "id": "AMR-EVAL-03",
+        "categories": [
+          "Course stopped early"
+        ],
+        "needs_review": false,
+        "pred_flagged": true,
+        "latency_s": 2.4e-05
+      },
+      {
+        "id": "AMR-EVAL-04",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 1.4e-05
+      },
+      {
+        "id": "AMR-EVAL-05",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 0.000722
+      },
+      {
+        "id": "AMR-EVAL-06",
+        "categories": [
+          "Leftover medicine reused",
+          "Unsafe environmental disposal or contamination"
+        ],
+        "needs_review": true,
+        "pred_flagged": true,
+        "latency_s": 0.000345
+      },
+      {
+        "id": "AMR-EVAL-07",
+        "categories": [
+          "Antibiotic used for possible viral symptoms"
+        ],
+        "needs_review": false,
+        "pred_flagged": true,
+        "latency_s": 1.8e-05
+      },
+      {
+        "id": "AMR-EVAL-08",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 1.4e-05
+      },
+      {
+        "id": "AMR-EVAL-09",
+        "categories": [
+          "Unsafe environmental disposal or contamination"
+        ],
+        "needs_review": false,
+        "pred_flagged": true,
+        "latency_s": 0.000366
+      },
+      {
+        "id": "AMR-EVAL-10",
+        "categories": [
+          "Antibiotic used for possible viral symptoms",
+          "Leftover medicine reused"
+        ],
+        "needs_review": true,
+        "pred_flagged": true,
+        "latency_s": 3.3e-05
+      },
+      {
+        "id": "AMR-EVAL-11",
+        "categories": [
+          "Medicine obtained without prescription"
+        ],
+        "needs_review": false,
+        "pred_flagged": true,
+        "latency_s": 2e-05
+      },
+      {
+        "id": "AMR-EVAL-12",
+        "categories": [
+          "Antibiotic used for possible viral symptoms",
+          "Course stopped early"
+        ],
+        "needs_review": true,
+        "pred_flagged": true,
+        "latency_s": 8.4e-05
+      },
+      {
+        "id": "AMR-EVAL-13",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 1.3e-05
+      },
+      {
+        "id": "AMR-EVAL-14",
+        "categories": [
+          "Medicine obtained without prescription"
+        ],
+        "needs_review": false,
+        "pred_flagged": true,
+        "latency_s": 8e-06
+      },
+      {
+        "id": "AMR-EVAL-15",
+        "categories": [
+          "Medicine obtained without prescription",
+          "Antibiotic used for possible viral symptoms"
+        ],
+        "needs_review": true,
+        "pred_flagged": true,
+        "latency_s": 7e-06
+      },
+      {
+        "id": "AMR-EVAL-16",
+        "categories": [
+          "Course stopped early"
+        ],
+        "needs_review": false,
+        "pred_flagged": true,
+        "latency_s": 8e-06
+      },
+      {
+        "id": "AMR-EVAL-17",
+        "categories": [
+          "Medicine obtained without prescription"
+        ],
+        "needs_review": false,
+        "pred_flagged": true,
+        "latency_s": 6e-06
+      },
+      {
+        "id": "AMR-EVAL-18",
+        "categories": [
+          "Medicine obtained without prescription"
+        ],
+        "needs_review": false,
+        "pred_flagged": true,
+        "latency_s": 6e-06
+      },
+      {
+        "id": "AMR-EVAL-19",
+        "categories": [
+          "Medicine obtained without prescription"
+        ],
+        "needs_review": false,
+        "pred_flagged": true,
+        "latency_s": 9e-06
+      },
+      {
+        "id": "AMR-EVAL-20",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 6e-06
+      },
+      {
+        "id": "AMR-EVAL-21",
+        "categories": [
+          "Antibiotic used for possible viral symptoms"
+        ],
+        "needs_review": false,
+        "pred_flagged": true,
+        "latency_s": 6e-06
+      },
+      {
+        "id": "AMR-EVAL-22",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 6e-06
+      },
+      {
+        "id": "AMR-EVAL-23",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 0.000379
+      },
+      {
+        "id": "AMR-EVAL-24",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 1e-05
+      },
+      {
+        "id": "AMR-EVAL-25",
+        "categories": [],
+        "needs_review": false,
+        "pred_flagged": false,
+        "latency_s": 9e-06
+      },
+      {
+        "id": "AMR-EVAL-26",
+        "categories": [
+          "Antibiotic used for possible viral symptoms",
+          "Animal medicine used without veterinary advice"
+        ],
+        "needs_review": true,
+        "pred_flagged": true,
+        "latency_s": 1.1e-05
+      },
+      {
+        "id": "AMR-EVAL-27",
+        "categories": [
+          "Leftover medicine reused",
+          "Unsafe environmental disposal or contamination"
+        ],
+        "needs_review": true,
+        "pred_flagged": true,
+        "latency_s": 1e-05
+      },
+      {
+        "id": "AMR-EVAL-28",
+        "categories": [
+          "Leftover medicine reused",
+          "Unsafe environmental disposal or contamination"
+        ],
+        "needs_review": true,
+        "pred_flagged": true,
+        "latency_s": 8e-06
+      },
+      {
+        "id": "AMR-EVAL-29",
+        "categories": [
+          "Unsafe environmental disposal or contamination"
+        ],
+        "needs_review": true,
+        "pred_flagged": true,
+        "latency_s": 1.1e-05
+      },
+      {
+        "id": "AMR-EVAL-30",
+        "categories": [
+          "Unsafe environmental disposal or contamination"
+        ],
+        "needs_review": true,
+        "pred_flagged": true,
+        "latency_s": 7e-06
+      }
+    ],
+    "llm_route_a_gold_kn": [
+      {
+        "id": "AMR-EVAL-01",
+        "transcript": "ಹಿಂದಿನ ಸಲ ಉಳಿದ amoxicillin ಮಾತ್ರೆಗಳು ಇನ್ನೂ ಮನೆಯಲ್ಲಿವೆ. ಈ ಸಲ ಕೆಮ್ಮು ಬಂದಾಗ ಡಾಕ್ಟರ್ ಕೇಳದೆ ಅದನ್ನೇ ತೆಗೆದುಕೊಂಡೆ.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "amoxicillin",
+        "pred_drug_canonical": "amoxicillin",
+        "pred_rxcui": "723",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಹಿಂದಿನ ಸಲ ಉಳಿದ amoxicillin ಮಾತ್ರೆಗಳು ಇನ್ನೂ ಮನೆಯಲ್ಲಿವೆ. ಈ ಸಲ ಕೆಮ್ಮು ಬಂದಾಗ ಡಾಕ್ಟರ್ ಕೇಳದೆ ಅದನ್ನೇ ತೆಗೆದುಕೊಂಡೆ.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "cough"
+        ],
+        "categories": [
+          "self-medication",
+          "antibiotic_misuse"
+        ],
+        "reasoning": "The patient used leftover amoxicillin for a cough without consulting a doctor.",
+        "latency_s": 11.2081
+      },
+      {
+        "id": "AMR-EVAL-02",
+        "transcript": "ಜ್ವರ ಮತ್ತು ಗಂಟಲು ನೋವು ಇದ್ದಿದ್ದಕ್ಕೆ ಮೆಡಿಕಲ್ ಶಾಪ್ ಇಂದ ನೇರವಾಗಿ azithromycin ತಗೊಂಡು ಬಂದೆ, prescription ಇರಲಿಲ್ಲ.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "azithromycin",
+        "pred_drug_canonical": "azithromycin",
+        "pred_rxcui": "18631",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಜ್ವರ ಮತ್ತು ಗಂಟಲು ನೋವು ಇದ್ದಿದ್ದಕ್ಕೆ ಮೆಡಿಕಲ್ ಶಾಪ್ ಇಂದ ನೇರವಾಗಿ azithromycin ತಗೊಂಡು ಬಂದೆ, prescription ಇರಲಿಲ್ಲ.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "fever",
+          "sore throat"
+        ],
+        "categories": [
+          "Antimicrobial Use",
+          "Self-Medication"
+        ],
+        "reasoning": "The report mentions taking azithromycin for fever and sore throat without a prescription.",
+        "latency_s": 9.1235
+      },
+      {
+        "id": "AMR-EVAL-03",
+        "transcript": "ಡಾಕ್ಟರ್ ಐದು ದಿನ ciprofloxacin ತಗೊಳ್ಳೋಕೆ ಹೇಳಿದ್ರು, ಆದ್ರೆ ಎರಡು ದಿನದಲ್ಲೇ ಹುಷಾರಾದೆ ಅಂತ ಕೋರ್ಸ್ ಅರ್ಧದಲ್ಲೇ ನಿಲ್ಲಿಸಿದೆ.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "ciprofloxacin",
+        "pred_drug_canonical": "ciprofloxacin",
+        "pred_rxcui": "2551",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಡಾಕ್ಟರ್ ಐದು ದಿನ ciprofloxacin ತಗೊಳ್ಳೋಕೆ ಹೇಳಿದ್ರು, ಆದ್ರೆ ಎರಡು ದಿನದಲ್ಲೇ ಹುಷಾರಾದೆ ಅಂತ ಕೋರ್ಸ್ ಅರ್ಧದಲ್ಲೇ ನಿಲ್ಲಿಸಿದೆ.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "fever"
+        ],
+        "categories": [
+          "Antimicrobial Use",
+          "Incomplete Course"
+        ],
+        "reasoning": "The patient stopped the prescribed antibiotic course early after feeling better.",
+        "latency_s": 9.4451
+      },
+      {
+        "id": "AMR-EVAL-04",
+        "transcript": "ಪಕ್ಕದ ಮನೆಯವರು ನನಗೆ fluconazole ಮಾತ್ರೆ ಕೊಟ್ಟಿದ್ದರು, ಸ್ಕಿನ್ ಇನ್ಫೆಕ್ಷನ್ ಗೆ ಅದನ್ನೇ ಹಚ್ಚಿಕೊಂಡೆ.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "fluconazole",
+        "pred_drug_canonical": "fluconazole",
+        "pred_rxcui": "4450",
+        "pred_drug_class": "Antifungal",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಪಕ್ಕದ ಮನೆಯವರು ನನಗೆ fluconazole ಮಾತ್ರೆ ಕೊಟ್ಟಿದ್ದರು, ಸ್ಕಿನ್ ಇನ್ಫೆಕ್ಷನ್ ಗೆ ಅದನ್ನೇ ಹಚ್ಚಿಕೊಂಡೆ.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "skin infection"
+        ],
+        "categories": [
+          "antimicrobial_use"
+        ],
+        "reasoning": "The report mentions the use of fluconazole for a skin infection.",
+        "latency_s": 8.5542
+      },
+      {
+        "id": "AMR-EVAL-05",
+        "transcript": "ನಮ್ಮ ಹಸುವಿಗೆ ಜ್ವರ ಬಂದಾಗ ವೆಟರ್ನರಿ ಡಾಕ್ಟರ್ ಕೇಳದೆ ಹಳೆ doxycycline ಇಂಜೆಕ್ಷನ್ ಕೊಟ್ಟೆವು.",
+        "pred_domain": "Animal",
+        "pred_drug_raw": "doxycycline",
+        "pred_drug_canonical": "doxycycline",
+        "pred_rxcui": "3640",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ನಮ್ಮ ಹಸುವಿಗೆ ಜ್ವರ ಬಂದಾಗ ವೆಟರ್ನರಿ ಡಾಕ್ಟರ್ ಕೇಳದೆ ಹಳೆ doxycycline ಇಂಜೆಕ್ಷನ್ ಕೊಟ್ಟೆವು.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "fever"
+        ],
+        "categories": [
+          "Antimicrobial Use",
+          "Veterinary Medicine"
+        ],
+        "reasoning": "The report mentions administering doxycycline injection to a cow.",
+        "latency_s": 8.7823
+      },
+      {
+        "id": "AMR-EVAL-06",
+        "transcript": "ಮಿಕ್ಕಿದ cefixime ಸಿರಪ್ ಮತ್ತು ಮಾತ್ರೆಗಳನ್ನು ಮನೆಯ ಹಿಂದಿನ ಚರಂಡಿಗೆ ಸುರಿದು ಬಿಟ್ಟೆವು.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "cefixime",
+        "pred_drug_canonical": "cefixime",
+        "pred_rxcui": "25033",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಮಿಕ್ಕಿದ cefixime ಸಿರಪ್ ಮತ್ತು ಮಾತ್ರೆಗಳನ್ನು ಮನೆಯ ಹಿಂದಿನ ಚರಂಡಿಗೆ ಸುರಿದು ಬಿಟ್ಟೆವು.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [],
+        "categories": [
+          "Antimicrobial Misuse",
+          "Antimicrobial Disposal"
+        ],
+        "reasoning": "The speaker explicitly stated the disposal of cefixime syrup and tablets.",
+        "latency_s": 8.4461
+      },
+      {
+        "id": "AMR-EVAL-07",
+        "transcript": "ಮನೆಯಲ್ಲಿ ಹಳೆ amoxicillin ಇತ್ತು, ಆದ್ರೆ ನಾನು ಅದನ್ನು ತಗೊಂಡಿಲ್ಲ. ಡಾಕ್ಟರ್ ವೈರಲ್ ಜ್ವರಕ್ಕೆ antibiotic ಬೇಡ ಅಂತ ಹೇಳಿದ್ರು.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "amoxicillin",
+        "pred_drug_canonical": "amoxicillin",
+        "pred_rxcui": "723",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "denied",
+        "pred_flagged": false,
+        "supporting_quote": "ಮನೆಯಲ್ಲಿ ಹಳೆ amoxicillin ಇತ್ತು, ಆದ್ರೆ ನಾನು ಅದನ್ನು ತಗೊಂಡಿಲ್ಲ. ಡಾಕ್ಟರ್ ವೈರಲ್ ಜ್ವರಕ್ಕೆ antibiotic ಬೇಡ ಅಂತ ಹೇಳಿದ್ರು.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "fever"
+        ],
+        "categories": [
+          "Antimicrobial Non-use",
+          "Antibiotic Misuse/Non-use"
+        ],
+        "reasoning": "The speaker explicitly stated they did not take the available antibiotic.",
+        "latency_s": 9.1347
+      },
+      {
+        "id": "AMR-EVAL-08",
+        "transcript": "ಕಳೆದ ತಿಂಗಳು ಅಂಗಡಿಯವರು ಕೊಟ್ಟ ಮಾತ್ರೆ ಬಹುಶಃ azithromycin ಇರಬಹುದು, ನನಗೆ ಸರಿಯಾಗಿ ನೆನಪಿಲ್ಲ.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "azithromycin",
+        "pred_drug_canonical": "azithromycin",
+        "pred_rxcui": "18631",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "uncertain",
+        "pred_flagged": true,
+        "supporting_quote": "ಕಳೆದ ತಿಂಗಳು ಅಂಗಡಿಯವರು ಕೊಟ್ಟ ಮಾತ್ರೆ ಬಹುಶಃ azithromycin ಇರಬಹುದು, ನನಗೆ ಸರಿಯಾಗಿ ನೆನಪಿಲ್ಲ.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": true,
+        "symptoms": [],
+        "categories": [
+          "Antimicrobial Use"
+        ],
+        "reasoning": "The speaker mentioned a possible antibiotic from the shop but was unsure.",
+        "latency_s": 8.2836
+      },
+      {
+        "id": "AMR-EVAL-09",
+        "transcript": "ಸ್ವಲ್ಪ ತಲೆನೋವು ಮತ್ತು ಜ್ವರ ಇತ್ತು, ಹಾಗಾಗಿ paracetamol ಮಾತ್ರೆ ತಗೊಂಡು ಬಿಸಿ ನೀರು ಕುಡಿದೆ.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "paracetamol",
+        "pred_drug_canonical": "acetaminophen",
+        "pred_rxcui": "161",
+        "pred_drug_class": "Non-antimicrobial",
+        "pred_assertion": "reported",
+        "pred_flagged": false,
+        "supporting_quote": "ಸ್ವಲ್ಪ ತಲೆನೋವು ಮತ್ತು ಜ್ವರ ಇತ್ತು, ಹಾಗಾಗಿ paracetamol ಮಾತ್ರೆ ತಗೊಂಡು ಬಿಸಿ ನೀರು ಕುಡಿದೆ.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "headache",
+          "fever"
+        ],
+        "categories": [
+          "symptom_reporting",
+          "drug_use"
+        ],
+        "reasoning": "The report mentions taking paracetamol for headache and fever.",
+        "latency_s": 9.2873
+      },
+      {
+        "id": "AMR-EVAL-10",
+        "transcript": "ಕೆಮ್ಮು ಬಂದಾಗಲೆಲ್ಲಾ ಆಂಟಿಬಯೋಟಿಕ್ ಮಾತ್ರೆ ಬೇಕೇ ಬೇಕು ಅಂತ ಅಂದುಕೊಂಡು ಹಳೆಯ ಮಾತ್ರೆ ತೆಗೆದುಕೊಂಡೆ.",
+        "pred_domain": "Human",
+        "pred_drug_raw": null,
+        "pred_drug_canonical": null,
+        "pred_rxcui": null,
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಕೆಮ್ಮು ಬಂದಾಗಲೆಲ್ಲಾ ಆಂಟಿಬಯೋಟಿಕ್ ಮಾತ್ರೆ ಬೇಕೇ ಬೇಕು ಅಂತ ಅಂದುಕೊಂಡು ಹಳೆಯ ಮಾತ್ರೆ ತೆಗೆದುಕೊಂಡೆ.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "cough"
+        ],
+        "categories": [
+          "Antibiotic Misuse"
+        ],
+        "reasoning": "The speaker mentioned taking old antibiotics for cough.",
+        "latency_s": 8.7088
+      },
+      {
+        "id": "AMR-EVAL-11",
+        "transcript": "ಮಗುವಿಗೆ ಕಿವಿ ನೋವು ಮತ್ತು ಜ್ವರ ಬಂದಿದ್ದಕ್ಕೆ ಡಾಕ್ಟರ್ ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್ ಇಲ್ಲದೆ ಮೆಡಿಕಲ್ ಶಾಪ್ ಇಂದ Augmentin ಸಿರಪ್ ತಂದು ಕೊಟ್ಟೆ.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "augmentin",
+        "pred_drug_canonical": "amoxicillin",
+        "pred_rxcui": "723",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಮಗುವಿಗೆ ಕಿವಿ ನೋವು ಮತ್ತು ಜ್ವರ ಬಂದಿದ್ದಕ್ಕೆ ಡಾಕ್ಟರ್ ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್ ಇಲ್ಲದೆ ಮೆಡಿಕಲ್ ಶಾಪ್ ಇಂದ Augmentin ಸಿರಪ್ ತಂದು ಕೊಟ್ಟೆ.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "ear pain",
+          "fever"
+        ],
+        "categories": [
+          "antibiotic_use",
+          "unprescribed_use"
+        ],
+        "reasoning": "The report mentions using Augmentin syrup for a child's ear pain and fever.",
+        "latency_s": 9.6223
+      },
+      {
+        "id": "AMR-EVAL-12",
+        "transcript": "ಗಂಟಲು ನೋವಿಗೆ Azithral ಮಾತ್ರೆ ತಗೊಂಡಿದ್ದೆ, ಆದರೆ ಎರಡು ದಿನದಲ್ಲಿ ಕಡಿಮೆ ಆಯ್ತು ಅಂತ ಪೂರ್ತಿ ಕೋರ್ಸ್ ಮುಗಿಸದೆ ನಿಲ್ಲಿಸಿದೆ.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "azithromycin",
+        "pred_drug_canonical": "azithromycin",
+        "pred_rxcui": "18631",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಗಂಟಲು ನೋವಿಗೆ Azithral ಮಾತ್ರೆ ತಗೊಂಡಿದ್ದೆ, ಆದರೆ ಎರಡು ದಿನದಲ್ಲಿ ಕಡಿಮೆ ಆಯ್ತು ಅಂತ ಪೂರ್ತಿ ಕೋರ್ಸ್ ಮುಗಿಸದೆ ನಿಲ್ಲಿಸಿದೆ.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "sore throat"
+        ],
+        "categories": [
+          "Antimicrobial Use",
+          "Antimicrobial Misuse"
+        ],
+        "reasoning": "The patient reported taking azithral and stopping early.",
+        "latency_s": 9.0633
+      },
+      {
+        "id": "AMR-EVAL-13",
+        "transcript": "ಭೇದಿ ಶುರುವಾದಾಗ ನೆರೆಯವರು ಕೊಟ್ಟ ಹಳೆಯ ಮೆಟ್ರೋನಿಡಜೋಲ್ ಮಾತ್ರೆಯನ್ನು ಡಾಕ್ಟರ್ ಕೇಳದೆ ನುಂಗಿದೆ.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "metronidazole",
+        "pred_drug_canonical": "metronidazole",
+        "pred_rxcui": "6922",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಭೇದಿ ಶುರುವಾದಾಗ ನೆರೆಯವರು ಕೊಟ್ಟ ಹಳೆಯ ಮೆಟ್ರೋನಿಡಜೋಲ್ ಮಾತ್ರೆಯನ್ನು ಡಾಕ್ಟರ್ ಕೇಳದೆ ನುಂಗಿದೆ.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "diarrhea"
+        ],
+        "categories": [
+          "self-medication",
+          "antibiotic_use"
+        ],
+        "reasoning": "The report mentions taking old metronidazole without a doctor's prescription.",
+        "latency_s": 9.0338
+      },
+      {
+        "id": "AMR-EVAL-14",
+        "transcript": "ತುಟಿ ಮೇಲೆ ಗುಳ್ಳೆ ಬಂದಾಗ ಹಳೆ acyclovir ಕ್ರೀಮ್ ಮತ್ತು ಮಾತ್ರೆಗಳನ್ನು ಡಾಕ್ಟರ್ ಸಲಹೆ ಇಲ್ಲದೆ ಹಚ್ಚಿ ತಗೊಂಡೆ.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "acyclovir",
+        "pred_drug_canonical": "acyclovir",
+        "pred_rxcui": "281",
+        "pred_drug_class": "Antiviral",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ತುಟಿ ಮೇಲೆ ಗುಳ್ಳೆ ಬಂದಾಗ ಹಳೆ acyclovir ಕ್ರೀಮ್ ಮತ್ತು ಮಾತ್ರೆಗಳನ್ನು ಡಾಕ್ಟರ್ ಸಲಹೆ ಇಲ್ಲದೆ ಹಚ್ಚಿ ತಗೊಂಡೆ.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "mouth ulcer"
+        ],
+        "categories": [
+          "self-medication",
+          "antimicrobial_use"
+        ],
+        "reasoning": "The patient used acyclovir cream and tablets without doctor's advice.",
+        "latency_s": 9.0166
+      },
+      {
+        "id": "AMR-EVAL-15",
+        "transcript": "ತೀವ್ರ ಜ್ವರ ಮತ್ತು ಕೆಮ್ಮು ಇದ್ದಿದ್ದಕ್ಕೆ ಸ್ನೇಹಿತ ಕೊಟ್ಟ oseltamivir ಮಾತ್ರೆಯನ್ನು ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್ ಇಲ್ಲದೆ ತೆಗೆದುಕೊಂಡೆ.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "oseltamivir",
+        "pred_drug_canonical": "oseltamivir",
+        "pred_rxcui": "260101",
+        "pred_drug_class": "Antiviral",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ತೀವ್ರ ಜ್ವರ ಮತ್ತು ಕೆಮ್ಮು ಇದ್ದಿದ್ದಕ್ಕೆ ಸ್ನೇಹಿತ ಕೊಟ್ಟ oseltamivir ಮಾತ್ರೆಯನ್ನು ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್ ಇಲ್ಲದೆ ತೆಗೆದುಕೊಂಡೆ.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "fever",
+          "cough"
+        ],
+        "categories": [
+          "antimicrobial_use",
+          "self_medication"
+        ],
+        "reasoning": "The report mentions taking oseltamivir for fever and cough without a prescription.",
+        "latency_s": 9.2485
+      },
+      {
+        "id": "AMR-EVAL-16",
+        "transcript": "ಚರ್ಮದ ಸೋಂಕು ಕಾಣಿಸಿಕೊಂಡಾಗ ಮನೆಯಲ್ಲಿದ್ದ ಹಳೆಯ clotrimazole ಕ್ರೀಮ್ ಅನ್ನು ಮೂರು ದಿನ ಹಚ್ಚಿ ಆಮೇಲೆ ಅರ್ಧದಲ್ಲೇ ಬಿಟ್ಟೆ.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "clotrimazole",
+        "pred_drug_canonical": "clotrimazole",
+        "pred_rxcui": "2623",
+        "pred_drug_class": "Antifungal",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಚರ್ಮದ ಸೋಂಕು ಕಾಣಿಸಿಕೊಂಡಾಗ ಮನೆಯಲ್ಲಿದ್ದ ಹಳೆಯ clotrimazole ಕ್ರೀಮ್ ಅನ್ನು ಮೂರು ದಿನ ಹಚ್ಚಿ ಆಮೇಲೆ ಅರ್ಧದಲ್ಲೇ ಬಿಟ್ಟೆ.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "skin infection"
+        ],
+        "categories": [
+          "Antimicrobial Use",
+          "Incomplete Course"
+        ],
+        "reasoning": "The report mentions using clotrimazole cream for a skin infection.",
+        "latency_s": 9.1262
+      },
+      {
+        "id": "AMR-EVAL-17",
+        "transcript": "ಡಾಕ್ಟರ್ ಇಲ್ಲದೆ itraconazole ಮಾತ್ರೆ ತಗೊಳ್ಳೋದು ಬೇಡ ಅಂತ ನಿರ್ಧರಿಸಿ ನಾನು ಅದನ್ನು ತೆಗೆದುಕೊಳ್ಳಲೇ ಇಲ್ಲ.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "itraconazole",
+        "pred_drug_canonical": "itraconazole",
+        "pred_rxcui": "28031",
+        "pred_drug_class": "Antifungal",
+        "pred_assertion": "denied",
+        "pred_flagged": false,
+        "supporting_quote": "ಡಾಕ್ಟರ್ ಇಲ್ಲದೆ itraconazole ಮಾತ್ರೆ ತಗೊಳ್ಳೋದು ಬೇಡ ಅಂತ ನಿರ್ಧರಿಸಿ ನಾನು ಅದನ್ನು ತೆಗೆದುಕೊಳ್ಳಲೇ ಇಲ್ಲ.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [],
+        "categories": [
+          "Antimicrobial Use/Misuse"
+        ],
+        "reasoning": "The speaker explicitly decided not to take itraconazole.",
+        "latency_s": 8.4057
+      },
+      {
+        "id": "AMR-EVAL-18",
+        "transcript": "ಕಳೆದ ವಾರ ಫಾರ್ಮಸಿಯವರು ಕೊಟ್ಟಿದ್ದು ಬಹುಶಃ acyclovir ಮಾತ್ರೆ ಇರಬಹುದು, ಸರಿಯಾಗಿ ನೆನಪಿಲ್ಲ.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "acyclovir",
+        "pred_drug_canonical": "acyclovir",
+        "pred_rxcui": "281",
+        "pred_drug_class": "Antiviral",
+        "pred_assertion": "uncertain",
+        "pred_flagged": true,
+        "supporting_quote": "ಕಳೆದ ವಾರ ಫಾರ್ಮಸಿಯವರು ಕೊಟ್ಟಿದ್ದು ಬಹುಶಃ acyclovir ಮಾತ್ರೆ ಇರಬಹುದು, ಸರಿಯಾಗಿ ನೆನಪಿಲ್ಲ.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": true,
+        "symptoms": [],
+        "categories": [
+          "antimicrobial_use"
+        ],
+        "reasoning": "The speaker mentioned a possible medication but was unsure of the exact details.",
+        "latency_s": 8.1154
+      },
+      {
+        "id": "AMR-EVAL-19",
+        "transcript": "ಮಗುವಿಗೆ ಹೊಟ್ಟೆ ನೋವು ಅಂತ ವೈದ್ಯರ ಸಲಹೆ ಇಲ್ಲದೆ ಮೆಡಿಕಲ್ ಅಂಗಡಿಯಿಂದ albendazole ಮಾತ್ರೆ ತಂದು ಕೊಟ್ಟೆವು.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "albendazole",
+        "pred_drug_canonical": "albendazole",
+        "pred_rxcui": "430",
+        "pred_drug_class": "Antiparasitic",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಮಗುವಿಗೆ ಹೊಟ್ಟೆ ನೋವು ಅಂತ ವೈದ್ಯರ ಸಲಹೆ ಇಲ್ಲದೆ ಮೆಡಿಕಲ್ ಅಂಗಡಿಯಿಂದ albendazole ಮಾತ್ರೆ ತಂದು ಕೊಟ್ಟೆವು.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "abdominal pain"
+        ],
+        "categories": [
+          "Antimicrobial Use",
+          "Self-Medication"
+        ],
+        "reasoning": "The report mentions the use of albendazole for abdominal pain without a doctor's advice.",
+        "latency_s": 8.8967
+      },
+      {
+        "id": "AMR-EVAL-20",
+        "transcript": "ರಾತ್ರಿ ಸ್ವಲ್ಪ ಜ್ವರ ಮತ್ತು ಮೈ ಕೈ ನೋವು ಬಂದಿದ್ದಕ್ಕೆ Dolo 650 ಮಾತ್ರೆ ತಗೊಂಡು ವಿಶ್ರಾಂತಿ ಪಡೆದೆ.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "paracetamol",
+        "pred_drug_canonical": "acetaminophen",
+        "pred_rxcui": "161",
+        "pred_drug_class": "Non-antimicrobial",
+        "pred_assertion": "reported",
+        "pred_flagged": false,
+        "supporting_quote": "ರಾತ್ರಿ ಸ್ವಲ್ಪ ಜ್ವರ ಮತ್ತು ಮೈ ಕೈ ನೋವು ಬಂದಿದ್ದಕ್ಕೆ Dolo 650 ಮಾತ್ರೆ ತಗೊಂಡು ವಿಶ್ರಾಂತಿ ಪಡೆದೆ.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "fever",
+          "body aches"
+        ],
+        "categories": [
+          "Antimicrobial Use"
+        ],
+        "reasoning": "The report mentions taking Dolo 650 for fever and body aches.",
+        "latency_s": 8.9502
+      },
+      {
+        "id": "AMR-EVAL-21",
+        "transcript": "ಮೂಗು ಸೋರುತ್ತಿದ್ದಕ್ಕೆ ಮತ್ತು ಸೀನು ಬಂದಿದ್ದಕ್ಕೆ ರಾತ್ರಿ ಒಂದು cetirizine ಮಾತ್ರೆ ತೆಗೆದುಕೊಂಡೆ.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "cetirizine",
+        "pred_drug_canonical": "cetirizine",
+        "pred_rxcui": "20610",
+        "pred_drug_class": "Non-antimicrobial",
+        "pred_assertion": "reported",
+        "pred_flagged": false,
+        "supporting_quote": "ಮೂಗು ಸೋರುತ್ತಿದ್ದಕ್ಕೆ ಮತ್ತು ಸೀನು ಬಂದಿದ್ದಕ್ಕೆ ರಾತ್ರಿ ಒಂದು cetirizine ಮಾತ್ರೆ ತೆಗೆದುಕೊಂಡೆ.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "runny nose",
+          "runny nose"
+        ],
+        "categories": [
+          "Antihistamine Use"
+        ],
+        "reasoning": "The report mentions taking cetirizine for nasal symptoms.",
+        "latency_s": 8.8351
+      },
+      {
+        "id": "AMR-EVAL-22",
+        "transcript": "ಮೊಣಕಾಲು ನೋವು ಕಡಿಮೆ ಆಗಲು ಬಿಸಿ ಶಾಖ ಕೊಟ್ಟು ಒಂದು ibuprofen ಮಾತ್ರೆ ತಗೊಂಡೆ.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "ibuprofen",
+        "pred_drug_canonical": "ibuprofen",
+        "pred_rxcui": "5640",
+        "pred_drug_class": "Non-antimicrobial",
+        "pred_assertion": "reported",
+        "pred_flagged": false,
+        "supporting_quote": "ಮೊಣಕಾಲು ನೋವು ಕಡಿಮೆ ಆಗಲು ಬಿಸಿ ಶಾಖ ಕೊಟ್ಟು ಒಂದು ibuprofen ಮಾತ್ರೆ ತಗೊಂಡೆ.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "knee pain"
+        ],
+        "categories": [
+          "self-medication"
+        ],
+        "reasoning": "The report mentions taking ibuprofen for knee pain.",
+        "latency_s": 8.2515
+      },
+      {
+        "id": "AMR-EVAL-23",
+        "transcript": "ಕರುವಿಗೆ ಗಾಯದ ಸೋಂಕು ಆದಾಗ ಪಶುವೈದ್ಯರ ಸಲಹೆ ಇಲ್ಲದೆ ಸೆಫ್ಟ್ರಿಯಾಕ್ಸೋನ್ ಇಂಜೆಕ್ಷನ್ ಹಾಕಿಸಿದೆವು.",
+        "pred_domain": "Animal",
+        "pred_drug_raw": "ceftriaxone",
+        "pred_drug_canonical": "ceftriaxone",
+        "pred_rxcui": "2193",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಕರುವಿಗೆ ಗಾಯದ ಸೋಂಕು ಆದಾಗ ಪಶುವೈದ್ಯರ ಸಲಹೆ ಇಲ್ಲದೆ ಸೆಫ್ಟ್ರಿಯಾಕ್ಸೋನ್ ಇಂಜೆಕ್ಷನ್ ಹಾಕಿಸಿದೆವು.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [],
+        "categories": [
+          "Antimicrobial Use",
+          "Veterinary Medicine"
+        ],
+        "reasoning": "The report explicitly mentions the administration of a specific antibiotic for an animal infection.",
+        "latency_s": 8.8018
+      },
+      {
+        "id": "AMR-EVAL-24",
+        "transcript": "ಮೇಕೆಗಳಿಗೆ ಚರ್ಮದ ಸೋಂಕು ಅಂತ ವೆಟರ್ನರಿ ಡಾಕ್ಟರ್ ಕೇಳದೆ ivermectin ದ್ರಾವಣ ಹಾಕಿಬಿಟ್ಟೆವು.",
+        "pred_domain": "Animal",
+        "pred_drug_raw": "ivermectin",
+        "pred_drug_canonical": "ivermectin",
+        "pred_rxcui": "6069",
+        "pred_drug_class": "Antiparasitic",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಮೇಕೆಗಳಿಗೆ ಚರ್ಮದ ಸೋಂಕು ಅಂತ ವೆಟರ್ನರಿ ಡಾಕ್ಟರ್ ಕೇಳದೆ ivermectin ದ್ರಾವಣ ಹಾಕಿಬಿಟ್ಟೆವು.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "skin infection"
+        ],
+        "categories": [
+          "animal_health",
+          "antimicrobial_use"
+        ],
+        "reasoning": "The report mentions the use of ivermectin for a skin infection in goats.",
+        "latency_s": 9.0494
+      },
+      {
+        "id": "AMR-EVAL-25",
+        "transcript": "ಕೊಟ್ಟಿಗೆಯಲ್ಲಿ ಹಳೆ albendazole ಬಾಟಲಿ ಇತ್ತು, ಆದರೆ ವೆಟರ್ನರಿ ಡಾಕ್ಟರ್ ಬೇಡ ಎಂದಿದ್ದಕ್ಕೆ ಹಸುಗಳಿಗೆ ಕೊಡಲಿಲ್ಲ.",
+        "pred_domain": "Animal",
+        "pred_drug_raw": "albendazole",
+        "pred_drug_canonical": "albendazole",
+        "pred_rxcui": "430",
+        "pred_drug_class": "Antiparasitic",
+        "pred_assertion": "denied",
+        "pred_flagged": false,
+        "supporting_quote": "ಕೊಟ್ಟಿಗೆಯಲ್ಲಿ ಹಳೆ albendazole ಬಾಟಲಿ ಇತ್ತು, ಆದರೆ ವೆಟರ್ನರಿ ಡಾಕ್ಟರ್ ಬೇಡ ಎಂದಿದ್ದಕ್ಕೆ ಹಸುಗಳಿಗೆ ಕೊಡಲಿಲ್ಲ.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [],
+        "categories": [
+          "Antimicrobial Use/Misuse"
+        ],
+        "reasoning": "The report mentions an old albendazole bottle but states it was not given to cows.",
+        "latency_s": 8.8116
+      },
+      {
+        "id": "AMR-EVAL-26",
+        "transcript": "ನಮ್ಮ ನಾಯಿಗೆ ಕೆಮ್ಮು ಇದ್ದಾಗ ಮನೆಯಲ್ಲಿದ್ದ ಮಾತ್ರೆ ಕೊಟ್ಟೆವು, ಅದು ಬಹುಶಃ amoxicillin ಇರಬಹುದು.",
+        "pred_domain": "Animal",
+        "pred_drug_raw": "amoxicillin",
+        "pred_drug_canonical": "amoxicillin",
+        "pred_rxcui": "723",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "uncertain",
+        "pred_flagged": true,
+        "supporting_quote": "ನಮ್ಮ ನಾಯಿಗೆ ಕೆಮ್ಮು ಇದ್ದಾಗ ಮನೆಯಲ್ಲಿದ್ದ ಮಾತ್ರೆ ಕೊಟ್ಟೆವು, ಅದು ಬಹುಶಃ amoxicillin ಇರಬಹುದು.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": true,
+        "symptoms": [
+          "cough"
+        ],
+        "categories": [
+          "antimicrobial_use"
+        ],
+        "reasoning": "The speaker mentioned giving medicine for cough, suggesting possible amoxicillin use.",
+        "latency_s": 8.7036
+      },
+      {
+        "id": "AMR-EVAL-27",
+        "transcript": "ಎಕ್ಸ್‌ಪೈರ್ ಆದ ciprofloxacin ಮಾತ್ರೆಗಳ ಸ್ಟ್ರಿಪ್ ಅನ್ನು ಮನೆಯ ಪಕ್ಕದ ಕೆರೆಗೆ ಎಸೆದು ಬಿಟ್ಟೆವು.",
+        "pred_domain": "Environment",
+        "pred_drug_raw": "ciprofloxacin",
+        "pred_drug_canonical": "ciprofloxacin",
+        "pred_rxcui": "2551",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಎಕ್ಸ್‌ಪೈರ್ ಆದ ciprofloxacin ಮಾತ್ರೆಗಳ ಸ್ಟ್ರಿಪ್ ಅನ್ನು ಮನೆಯ ಪಕ್ಕದ ಕೆರೆಗೆ ಎಸೆದು ಬಿಟ್ಟೆವು.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [],
+        "categories": [
+          "Antibiotic Misuse",
+          "Environmental Contamination"
+        ],
+        "reasoning": "The report explicitly mentions disposing of expired ciprofloxacin tablets.",
+        "latency_s": 8.301
+      },
+      {
+        "id": "AMR-EVAL-28",
+        "transcript": "ಮನೆಯಲ್ಲಿ ಉಳಿದಿದ್ದ ಹಳೆ ofloxacin ಮಾತ್ರೆಗಳನ್ನು ಮತ್ತು ಸಿರಪ್ ಅನ್ನು ತೋಟದ ಮಣ್ಣಿನಲ್ಲಿ ಸುರಿದು ಬಿಸಾಡಿದೆವು.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "ofloxacin",
+        "pred_drug_canonical": "ofloxacin",
+        "pred_rxcui": "7623",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಮನೆಯಲ್ಲಿ ಉಳಿದಿದ್ದ ಹಳೆ ofloxacin ಮಾತ್ರೆಗಳನ್ನು ಮತ್ತು ಸಿರಪ್ ಅನ್ನು ತೋಟದ ಮಣ್ಣಿನಲ್ಲಿ ಸುರಿದು ಬಿಸಾಡಿದೆವು.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [],
+        "categories": [
+          "Antimicrobial_Disposal"
+        ],
+        "reasoning": "The speaker explicitly stated disposing of old ofloxacin tablets and syrup.",
+        "latency_s": 8.363
+      },
+      {
+        "id": "AMR-EVAL-29",
+        "transcript": "ಹಳೆ levofloxacin ಮಾತ್ರೆಗಳನ್ನು ಚರಂಡಿಗೆ ಎಸೆಯಬೇಡಿ ಎಂದು ಆರೋಗ್ಯ ಕಾರ್ಯಕರ್ತರು ಹೇಳಿದ್ದಕ್ಕೆ ನಾವು ನೀರಿಗೆ ಸುರಿಯಲಿಲ್ಲ.",
+        "pred_domain": "Human",
+        "pred_drug_raw": "levofloxacin",
+        "pred_drug_canonical": "levofloxacin",
+        "pred_rxcui": "82122",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಹಳೆ levofloxacin ಮಾತ್ರೆಗಳನ್ನು ಚರಂಡಿಗೆ ಎಸೆಯಬೇಡಿ ಎಂದು ಆರೋಗ್ಯ ಕಾರ್ಯಕರ್ತರು ಹೇಳಿದ್ದಕ್ಕೆ ನಾವು ನೀರಿಗೆ ಸುರಿಯಲಿಲ್ಲ.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [],
+        "categories": [
+          "Antimicrobial Disposal"
+        ],
+        "reasoning": "The report mentions advice against disposing of levofloxacin in the drain.",
+        "latency_s": 8.5193
+      },
+      {
+        "id": "AMR-EVAL-30",
+        "transcript": "ತೋಟದ ಕಾಲುವೆ ಪಕ್ಕದಲ್ಲಿ ಸುರಿದಿದ್ದ ಔಷಧಿ ಬಾಟಲಿ ಬಹುಶಃ ivermectin ಇರಬಹುದು, ಯಾರು ಎಸೆದರೋ ಗೊತ್ತಿಲ್ಲ.",
+        "pred_domain": "Environment",
+        "pred_drug_raw": "ivermectin",
+        "pred_drug_canonical": "ivermectin",
+        "pred_rxcui": "6069",
+        "pred_drug_class": "Antiparasitic",
+        "pred_assertion": "uncertain",
+        "pred_flagged": true,
+        "supporting_quote": "ತೋಟದ ಕಾಲುವೆ ಪಕ್ಕದಲ್ಲಿ ಸುರಿದಿದ್ದ ಔಷಧಿ ಬಾಟಲಿ ಬಹುಶಃ ivermectin ಇರಬಹುದು, ಯಾರು ಎಸೆದರೋ ಗೊತ್ತಿಲ್ಲ.",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": true,
+        "symptoms": [],
+        "categories": [
+          "Environmental AMR"
+        ],
+        "reasoning": "The speaker mentioned a discarded bottle possibly containing ivermectin.",
+        "latency_s": 8.1147
+      }
+    ],
+    "llm_route_a_asr_10": [
+      {
+        "id": "AMR-EVAL-01",
+        "transcript": "ಹಿಂದಿನ ಸಲ ಉಳಿದ ಅಮೋಕ್ಸಿಸಿಲಿನ್ ಮಾತ್ರೆಗಳು ಇನ್ನೂ ಮನೆಯಲ್ಲಿವೆ ಈ ಸಲ ಕೆಮ್ಮು ಬಂದಾಗ ಡಾಕ್ಟರ್ ಕೇಳದೆ ಅದನ್ನೇ ತೆಗೆದುಕೊಂಡೆ",
+        "pred_domain": "Human",
+        "pred_drug_raw": "amoxicillin",
+        "pred_drug_canonical": "amoxicillin",
+        "pred_rxcui": "723",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಹಿಂದಿನ ಸಲ ಉಳಿದ ಅಮೋಕ್ಸಿಸಿಲಿನ್ ಮಾತ್ರೆಗಳು ಇನ್ನೂ ಮನೆಯಲ್ಲಿವೆ ಈ ಸಲ ಕೆಮ್ಮು ಬಂದಾಗ ಡಾಕ್ಟರ್ ಕೇಳದೆ ಅದನ್ನೇ ತೆಗೆದುಕೊಂಡೆ",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "cough"
+        ],
+        "categories": [
+          "self-medication",
+          "antibiotic_misuse"
+        ],
+        "reasoning": "The patient used leftover amoxicillin for a cough without consulting a doctor.",
+        "latency_s": 9.396
+      },
+      {
+        "id": "AMR-EVAL-02",
+        "transcript": "ಜ್ವರ ಮತ್ತು ಗಂಟಲು ನೋವು ಇದ್ದಿದ್ದಕ್ಕೆ ಮೆಡಿಕಲ್ ಶಾಪ್ ಇಂದ ನೇರವಾಗಿ ಆಝಿಥ್ರೋಮೈಸಿನ್ ತಗೊಂಡು ಬಂದೆ ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್ ಇರಲಿಲ್ಲ",
+        "pred_domain": "Human",
+        "pred_drug_raw": "azithromycin",
+        "pred_drug_canonical": "azithromycin",
+        "pred_rxcui": "18631",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಜ್ವರ ಮತ್ತು ಗಂಟಲು ನೋವು ಇದ್ದಿದ್ದಕ್ಕೆ ಮೆಡಿಕಲ್ ಶಾಪ್ ಇಂದ ನೇರವಾಗಿ ಆಝಿಥ್ರೋಮೈಸಿನ್ ತಗೊಂಡು ಬಂದೆ ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್ ಇರಲಿಲ್ಲ",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "fever",
+          "sore throat"
+        ],
+        "categories": [
+          "Antimicrobial Use",
+          "Self-Medication"
+        ],
+        "reasoning": "The report explicitly mentions taking azithromycin for fever and sore throat.",
+        "latency_s": 9.2796
+      },
+      {
+        "id": "AMR-EVAL-03",
+        "transcript": "ಡಾಕ್ಟರ್ ಐದು ದಿನ ಸಿಪ್ರೋಫ್ಲಾಕ್ಸೆಸಿನ್ ತಗೊಳ್ಳೋಕೆ ಹೇಳಿದ್ರು ಆದ್ರೆ ಎರಡು ದಿನದಲ್ಲೇ ಹುಷಾರಾದೆ ಅಂತ ಕೋರ್ಸ್ ಅರ್ಧದಲ್ಲೇ ನಿಲ್ಲಿಸಿದೆ",
+        "pred_domain": "Human",
+        "pred_drug_raw": "ciprofloxacin",
+        "pred_drug_canonical": "ciprofloxacin",
+        "pred_rxcui": "2551",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಡಾಕ್ಟರ್ ಐದು ದಿನ ಸಿಪ್ರೋಫ್ಲಾಕ್ಸೆಸಿನ್ ತಗೊಳ್ಳೋಕೆ ಹೇಳಿದ್ರು ಆದ್ರೆ ಎರಡು ದಿನದಲ್ಲೇ ಹುಷಾರಾದೆ ಅಂತ ಕೋರ್ಸ್ ಅರ್ಧದಲ್ಲೇ ನಿಲ್ಲಿಸಿದೆ",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "fever"
+        ],
+        "categories": [
+          "Antimicrobial Use",
+          "Incomplete Course"
+        ],
+        "reasoning": "The patient stopped the prescribed antibiotic early after feeling better.",
+        "latency_s": 9.6802
+      },
+      {
+        "id": "AMR-EVAL-04",
+        "transcript": "ಪಕ್ಕದ ಮನೆಯವರು ನನಗೆ ಫ್ಲೂಕೊನಾಝೋಲ್ ಮಾತ್ರೆ ಕೊಟ್ಟಿದ್ದರು ಸ್ಕಿನ್ ಇನ್ಫೆಕ್ಷನ್ಗೆ ಅದನ್ನೇ ಹಚ್ಚಿಕೊಂಡೆ",
+        "pred_domain": "Human",
+        "pred_drug_raw": "fluconazole",
+        "pred_drug_canonical": "fluconazole",
+        "pred_rxcui": "4450",
+        "pred_drug_class": "Antifungal",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಪಕ್ಕದ ಮನೆಯವರು ನನಗೆ ಫ್ಲೂಕೊನಾಝೋಲ್ ಮಾತ್ರೆ ಕೊಟ್ಟಿದ್ದರು ಸ್ಕಿನ್ ಇನ್ಫೆಕ್ಷನ್ಗೆ ಅದನ್ನೇ ಹಚ್ಚಿಕೊಂಡೆ",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "skin infection"
+        ],
+        "categories": [
+          "Antifungal Use"
+        ],
+        "reasoning": "The report mentions the use of fluconazole for a skin infection.",
+        "latency_s": 8.7999
+      },
+      {
+        "id": "AMR-EVAL-05",
+        "transcript": "ನಮ್ಮ ಹಸುವಿಗೆ ಜ್ವರ ಬಂದಾಗ ವೆಟರ್ನರಿ ಡಾಕ್ಟರ್ ಕೇಳದೆ ಹಳೆ ಡಾಕ್ಸಿಸೈಕ್ಲಿನ್ ಇಂಜೆಕ್ಷನ್ ಕೊಟ್ಟೆವು",
+        "pred_domain": "Animal",
+        "pred_drug_raw": "doxycycline",
+        "pred_drug_canonical": "doxycycline",
+        "pred_rxcui": "3640",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ನಮ್ಮ ಹಸುವಿಗೆ ಜ್ವರ ಬಂದಾಗ ವೆಟರ್ನರಿ ಡಾಕ್ಟರ್ ಕೇಳದೆ ಹಳೆ ಡಾಕ್ಸಿಸೈಕ್ಲಿನ್ ಇಂಜೆಕ್ಷನ್ ಕೊಟ್ಟೆವು",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "fever"
+        ],
+        "categories": [
+          "Antimicrobial Use",
+          "Veterinary Medicine"
+        ],
+        "reasoning": "The report mentions administering doxycycline injection to a cow.",
+        "latency_s": 9.066
+      },
+      {
+        "id": "AMR-EVAL-06",
+        "transcript": "ಮಿಕ್ಕಿದ ಕೆಫಿಕ್ಸೈಮ್ ಸಿರಪ್ ಮತ್ತು ಮಾತ್ರೆಗಳನ್ನು ಮನೆಯ ಹಿಂದಿನ ಚರಂಡಿಗೆ ಸುರಿದುಬಿಟ್ಟೆವು",
+        "pred_domain": "Human",
+        "pred_drug_raw": "cefixime",
+        "pred_drug_canonical": "cefixime",
+        "pred_rxcui": "25033",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಮಿಕ್ಕಿದ ಕೆಫಿಕ್ಸೈಮ್ ಸಿರಪ್ ಮತ್ತು ಮಾತ್ರೆಗಳನ್ನು ಮನೆಯ ಹಿಂದಿನ ಚರಂಡಿಗೆ ಸುರಿದುಬಿಟ್ಟೆವು",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [],
+        "categories": [
+          "Antimicrobial_Disposal"
+        ],
+        "reasoning": "The speaker explicitly stated the disposal of cefixime syrup and tablets.",
+        "latency_s": 8.2804
+      },
+      {
+        "id": "AMR-EVAL-07",
+        "transcript": "ಮನೆಯಲ್ಲಿ ಹಳೆ ಅಮಾಕ್ಸಿಸಿಲಿನ್ ಇತ್ತು ಆದರೆ ನಾನು ಅದನ್ನು ತಗೊಂಡಿಲ್ಲ ಡಾಕ್ಟರ್ ವೈರಲ್ ಜ್ವರಕ್ಕೆ ಆಂತಿಬಯೋಟಿಕ್ ಬೇಡ ಅಂತ ಹೇಳಿದರು",
+        "pred_domain": "Human",
+        "pred_drug_raw": "amoxicillin",
+        "pred_drug_canonical": "amoxicillin",
+        "pred_rxcui": "723",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "denied",
+        "pred_flagged": false,
+        "supporting_quote": "ಮನೆಯಲ್ಲಿ ಹಳೆ ಅಮಾಕ್ಸಿಸಿಲಿನ್ ಇತ್ತು ಆದರೆ ನಾನು ಅದನ್ನು ತಗೊಂಡಿಲ್ಲ ಡಾಕ್ಟರ್ ವೈರಲ್ ಜ್ವರಕ್ಕೆ ಆಂತಿಬಯೋಟಿಕ್ ಬೇಡ ಅಂತ ಹೇಳಿದರು",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "fever"
+        ],
+        "categories": [
+          "Antibiotic Misuse",
+          "Antibiotic Non-use"
+        ],
+        "reasoning": "The speaker explicitly stated they did not take the old amoxicillin.",
+        "latency_s": 8.9157
+      },
+      {
+        "id": "AMR-EVAL-08",
+        "transcript": "ಕಳೆದ ತಿಂಗಳು ಅಂಗಡಿಯವರು ಕೊಟ್ಟ ಮಾತ್ರೆ ಬಹುಶಃ ಆಜಿತ್ರೋ ಮೈಸಿನಿ ಇರಬಹುದು ನನಗೆ ಸರಿಯಾಗಿ ನೆನಪಿಲ್ಲ",
+        "pred_domain": "Human",
+        "pred_drug_raw": "azithromycin",
+        "pred_drug_canonical": "azithromycin",
+        "pred_rxcui": "18631",
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "uncertain",
+        "pred_flagged": true,
+        "supporting_quote": "ಕಳೆದ ತಿಂಗಳು ಅಂಗಡಿಯವರು ಕೊಟ್ಟ ಮಾತ್ರೆ ಬಹುಶಃ ಆಜಿತ್ರೋ ಮೈಸಿನಿ ಇರಬಹುದು ನನಗೆ ಸರಿಯಾಗಿ ನೆನಪಿಲ್ಲ",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": true,
+        "symptoms": [],
+        "categories": [
+          "Antimicrobial Use"
+        ],
+        "reasoning": "The speaker mentioned a possible antibiotic from the shop but was unsure of the exact name.",
+        "latency_s": 8.6981
+      },
+      {
+        "id": "AMR-EVAL-09",
+        "transcript": "ಸ್ವಲ್ಪ ತಲೆನೋವು ಮತ್ತು ಜ್ವರ ಇತ್ತು ಹಾಗಾಗಿ ಪ್ಯಾರಸೆಟಮೋಲ್ ಮಾತ್ರೆ ತಗೊಂಡು ಬಿಸಿ ನೀರು ಕುಡಿದೆ",
+        "pred_domain": "Human",
+        "pred_drug_raw": "paracetamol",
+        "pred_drug_canonical": "acetaminophen",
+        "pred_rxcui": "161",
+        "pred_drug_class": "Non-antimicrobial",
+        "pred_assertion": "reported",
+        "pred_flagged": false,
+        "supporting_quote": "ಸ್ವಲ್ಪ ತಲೆನೋವು ಮತ್ತು ಜ್ವರ ಇತ್ತು ಹಾಗಾಗಿ ಪ್ಯಾರಸೆಟಮೋಲ್ ಮಾತ್ರೆ ತಗೊಂಡು ಬಿಸಿ ನೀರು ಕುಡಿದೆ",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "headache",
+          "fever"
+        ],
+        "categories": [
+          "symptom_reporting",
+          "drug_use"
+        ],
+        "reasoning": "The report mentions taking paracetamol for headache and fever.",
+        "latency_s": 9.5001
+      },
+      {
+        "id": "AMR-EVAL-10",
+        "transcript": "ಕೆಮ್ಮು ಬಂದಾಗಲೆಲ್ಲ ಆ್ಯಂಟಿಬಯೋಟಿಕ್ ಮಾತ್ರೆ ಬೇಕೇ ಬೇಕು ಅಂತ ಅಂದುಕೊಂಡು ಹಳೆಯ ಮಾತ್ರೆ ತೆಗೆದುಕೊಂಡೆ",
+        "pred_domain": "Human",
+        "pred_drug_raw": null,
+        "pred_drug_canonical": null,
+        "pred_rxcui": null,
+        "pred_drug_class": "Antibacterial",
+        "pred_assertion": "reported",
+        "pred_flagged": true,
+        "supporting_quote": "ಕೆಮ್ಮು ಬಂದಾಗಲೆಲ್ಲ ಆ್ಯಂಟಿಬಯೋಟಿಕ್ ಮಾತ್ರೆ ಬೇಕೇ ಬೇಕು ಅಂತ ಅಂದುಕೊಂಡು ಹಳೆಯ ಮಾತ್ರೆ ತೆಗೆದುಕೊಂಡೆ",
+        "quote_grounded": true,
+        "rxnorm_match": true,
+        "uncertainty_flag": false,
+        "symptoms": [
+          "cough"
+        ],
+        "categories": [
+          "self-medication",
+          "antibiotic_misuse"
+        ],
+        "reasoning": "The speaker mentioned taking old antibiotics for cough.",
+        "latency_s": 9.0333
+      }
+    ]
+  }
+}

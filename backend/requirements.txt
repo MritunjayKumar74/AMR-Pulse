@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic>=2
+pytest
+httpx
+torch
+torchaudio
+transformers
+sentencepiece
+soundfile
+faster-whisper
+jiwer
+requests
